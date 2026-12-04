@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite it as below."
+title: "Propp's Tale Schema"
+abstract: "An interactive visualisation of Propp’s Morphology of the Folktale: all 31 functions, their sequence, pairs and spheres of action, alongside Propp’s own analyses of Russian wonder tales."
+authors:
+  - family-names: Levchenko
+    given-names: Maria
+    orcid: "https://orcid.org/0009-0008-2649-0729"
+license: CC-BY-4.0
+url: "https://propp-morphology.github.io/"
+repository-code: "https://github.com/propp-morphology/propp-morphology.github.io"
+keywords:
+  - Vladimir Propp
+  - Morphology of the Folktale
+  - folktale
+  - narratology
+  - digital humanities
